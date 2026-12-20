@@ -1200,3 +1200,10 @@ releases.claude.com
 _22224._https.zagent2671.yg5sjx5kzy.com
 zagent2689.yg5sjx5kzy.com
 zagent1615.hola.org
+zagent2027.hola.org
+_22224._https.zagent2027.hola.org
+_22224._https.zagent2672.yg5sjx5kzy.com
+zagent2672.yg5sjx5kzy.com
+_22224._https.zagent2672.hola.org
+zagent2672.hola.org
+
